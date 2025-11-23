@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ana</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom, #ffeef8, #ffe0f0);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .flower {
+            position: absolute;
+            font-size: 40px;
+            animation: float 15s infinite ease-in-out;
+            opacity: 0.6;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-30px) rotate(180deg);
+            }
+        }
+        
+        .flower:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+        .flower:nth-child(2) { top: 20%; left: 80%; animation-delay: 2s; }
+        .flower:nth-child(3) { top: 60%; left: 15%; animation-delay: 4s; }
+        .flower:nth-child(4) { top: 70%; left: 85%; animation-delay: 1s; }
+        .flower:nth-child(5) { top: 40%; left: 5%; animation-delay: 3s; }
+        .flower:nth-child(6) { top: 80%; left: 50%; animation-delay: 5s; }
+        .flower:nth-child(7) { top: 15%; left: 50%; animation-delay: 2.5s; }
+        .flower:nth-child(8) { top: 50%; left: 90%; animation-delay: 4.5s; }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 40px;
+            max-width: 600px;
+            box-shadow: 0 8px 32px rgba(255, 105, 180, 0.3);
+            position: relative;
+            z-index: 10;
+            border: 2px solid rgba(255, 182, 193, 0.5);
+        }
+        
+        h1 {
+            color: #d63384;
+            font-size: 32px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        
+        .message {
+            color: #444;
+            font-size: 18px;
+            line-height: 2;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+        
+        .message p {
+            margin-bottom: 15px;
+        }
+        
+        .decorative-flower {
+            text-align: center;
+            font-size: 50px;
+            margin-top: 20px;
+            animation: spin 3s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        
+        .btn {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+        
+        .btn-si {
+            background: #d63384;
+            color: white;
+        }
+        
+        .btn-si:hover {
+            background: #c12874;
+            transform: scale(1.05);
+        }
+        
+        .btn-no {
+            background: #6c757d;
+            color: white;
+        }
+        
+        .btn-no:hover {
+            background: #5a6268;
+        }
+        
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background: #f0f;
+            position: absolute;
+            animation: confetti-fall 3s linear forwards;
+        }
+        
+        @keyframes confetti-fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        .celebration {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 24px;
+            color: #d63384;
+            font-weight: bold;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="flower">🌸</div>
+    <div class="flower">🌺</div>
+    <div class="flower">🌼</div>
+    <div class="flower">🌷</div>
+    <div class="flower">🌹</div>
+    <div class="flower">🌻</div>
+    <div class="flower">💐</div>
+    <div class="flower">🌸</div>
+    
+    <div class="container">
+        <h1>Ana 🌹</h1>
+        <div class="message">
+            <p>
+                Ana, la verdad sí me gustaría intentarlo. Sé que tal vez suene repetitivo, 
+                pero realmente quiero que sepas lo que siento. Entiendo que puede ser difícil 
+                para ti, y he tratado de entenderlo desde tu perspectiva, de ponerme en tu lugar 
+                y ver las cosas como tú las ves.
+            </p>
+            <p>
+                No quiero que te cierres a la idea de que no, sin siquiera darle una oportunidad. 
+                Sé que he puesto de mi parte en todo esto, he intentado hacer las cosas bien, 
+                he sido honesto contigo y he tratado de demostrarte con acciones, no solo con palabras.
+            </p>
+            <p>
+                Creo que he hecho todo lo que estaba a mi alcance para que esto funcione. 
+                No pienso hacerte daño, eso es lo último que quisiera. Al contrario, quiero 
+                que estés bien, que seas feliz, y si puedo ser parte de esa felicidad, sería 
+                algo que valoraría enormemente.
+            </p>
+            <p>
+                Solo me gustaría que lo intentes, que le des una oportunidad real a esto. 
+                No te pido que cambies de la noche a la mañana, solo que consideres la posibilidad 
+                de que podría funcionar. A veces las mejores cosas de la vida vienen cuando nos 
+                atrevemos a dar ese paso, cuando dejamos el miedo a un lado y simplemente intentamos.
+            </p>
+        </div>
+        <div class="decorative-flower">🌺</div>
+        
+        <div class="buttons">
+            <button class="btn btn-si" id="btnSi">💖 Sí, acepto</button>
+            <button class="btn btn-no" id="btnNo">😔 No</button>
+        </div>
+        
+        <div class="celebration" id="celebration">
+            🎉 ¡Sabía que dirías que sí! 🎉
+        </div>
+    </div>
+    
+    <script>
+        const btnSi = document.getElementById('btnSi');
+        const btnNo = document.getElementById('btnNo');
+        const celebration = document.getElementById('celebration');
+        let noClickCount = 0;
+        
+        btnNo.addEventListener('click', function() {
+            noClickCount++;
+            
+            // Reducir tamaño del botón "No"
+            const newSizeNo = Math.max(10, 18 - noClickCount * 2);
+            const newPaddingNo = Math.max(5, 15 - noClickCount * 2);
+            btnNo.style.fontSize = newSizeNo + 'px';
+            btnNo.style.padding = newPaddingNo + 'px ' + (newPaddingNo * 2) + 'px';
+            
+            // Aumentar tamaño del botón "Sí"
+            const newSizeSi = 18 + noClickCount * 3;
+            const newPaddingSi = 15 + noClickCount * 3;
+            btnSi.style.fontSize = newSizeSi + 'px';
+            btnSi.style.padding = newPaddingSi + 'px ' + (newPaddingSi * 2) + 'px';
+            
+            // Si el botón es muy pequeño, ocultarlo
+            if (noClickCount >= 5) {
+                btnNo.style.display = 'none';
+            }
+        });
+        
+        btnSi.addEventListener('click', function() {
+            // Mostrar celebración
+            celebration.style.display = 'block';
+            
+            // Ocultar botones
+            btnSi.style.display = 'none';
+            btnNo.style.display = 'none';
+            
+            // Crear confeti
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    createConfetti();
+                }, i * 30);
+            }
+        });
+        
+        function createConfetti() {
+            const confetti = document.createElement('div');
+            confetti.className = 'confetti';
+            confetti.style.left = Math.random() * window.innerWidth + 'px';
+            confetti.style.top = '-10px';
+            confetti.style.background = ['#ff0000', '#00ff00', '#0000ff', '#ffff00', '#ff00ff', '#00ffff'][Math.floor(Math.random() * 6)];
+            confetti.style.width = Math.random() * 10 + 5 + 'px';
+            confetti.style.height = confetti.style.width;
+            document.body.appendChild(confetti);
+            
+            setTimeout(() => {
+                confetti.remove();
+            }, 3000);
+        }
+    </script>
+</html>
